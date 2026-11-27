@@ -8,6 +8,7 @@
 ## SavedVariablesPerCharacter: WaylaidWritRouteCharDB
 ## AddonCompartmentFunc: WaylaidWritRoute_OnAddonCompartmentClick
 ## OptionalDeps: EasyFind, EasyFind_GPS, Auctionator
+## X-Curse-Project-ID: 1834846
 
 Libs\LibJagerenteAuction\LibJagerenteAuction.lua
 Core\Init.lua
