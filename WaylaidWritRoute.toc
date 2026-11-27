@@ -1,0 +1,35 @@
+## Interface: 16001
+## Title: WaylaidWritRoute
+## Notes: Buys Craftsman's Writs and the items they ask for on the auction house, zone by zone from a map, and lays a route to the turn-in NPCs.
+## Notes-ruRU: Покупает заказы ремесленника и нужные им предметы на аукционе, по зонам с карты, и прокладывает маршрут к тем, кто их принимает.
+## Version: 1.0.0
+## IconTexture: Interface\AddOns\WaylaidWritRoute\Media\Icon
+## SavedVariables: WaylaidWritRouteDB
+## SavedVariablesPerCharacter: WaylaidWritRouteCharDB
+## AddonCompartmentFunc: WaylaidWritRoute_OnAddonCompartmentClick
+## OptionalDeps: EasyFind, EasyFind_GPS, Auctionator
+
+Libs\LibJagerenteAuction\LibJagerenteAuction.lua
+Core\Init.lua
+Core\Locales.lua
+Data\Writs.lua
+Core\Database.lua
+Core\Writs.lua
+Core\Inventory.lua
+Core\Plan.lua
+Core\Prices.lua
+Core\Market.lua
+Core\Shopper.lua
+Core\Standing.lua
+Core\Route.lua
+UI\Theme.lua
+UI\Widgets.lua
+UI\MapView.lua
+UI\OrderList.lua
+UI\StandingBar.lua
+UI\AuctionTab.lua
+UI\TripWindow.lua
+UI\MinimapButton.lua
+UI\About.lua
+UI\Options.lua
+Core\Commands.lua

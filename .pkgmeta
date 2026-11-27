@@ -1,0 +1,5 @@
+package-as: WaylaidWritRoute
+
+ignore:
+  - README.md
+  - branding
